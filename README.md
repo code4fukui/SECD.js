@@ -1,25 +1,21 @@
 # SECD.js
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A partial implementation of SECD machine using JavaScript.
+SECD Virtual Machine in JavaScript
 
-## Features
+**Live demo**: https://code4fukui.github.io/SECD.js/
 
-- Implements the SECD (Stack, Environment, Control, Dump) virtual machine in JavaScript.
-- Allows users to input lambda expressions in a text box and see the results.
-- Provides a sidebar with example lambda expressions for easy access.
-- Logs the state of the SECD machine (stack, environment, control, dump) to the browser console.
+## Technology Stack
 
-## Requirements
 
-No specific requirements. The project can be run in any modern web browser.
+## Installation & Setup
 
-## Usage
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/SECD.js/
 
-1. Open the provided `index.html` file in a web browser.
-2. Enter a lambda expression in the text box and press Enter. The result will be displayed in the "Result" section.
-3. Click on the example lambda expressions in the sidebar to automatically populate the text box.
-4. Open the browser console (F12 key) to see the contents of the SECD machine's stack, environment, control, and dump.
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
